@@ -83,5 +83,10 @@ URL lain (mis. `/lab10_php_oop/admin/rahasia`) menghasilkan halaman 404.
 <img width="1365" height="605" alt="Screenshot 2026-11-30 145439" src="https://github.com/user-attachments/assets/8170432d-2ca2-4e48-9d58-c650511bfe44" />
 
 ## Gambar Latihan 
-<img width="1350" height="474" alt="Screenshot 2026-11-30 142106" src="https://github.com/user-attachments/assets/3c65b938-6615-4ce7-9866-c4df634440ff" />
+<img width="1350" height="474" alt="Screenshot 2026-11-30 142106" src="https://github.com/user-attachments/assets/0dfe07a4-c353-4125-bda7-6e241fdb0d27" />
+<img width="681" height="616" alt="Screenshot 2026-11-30 143244" src="https://github.com/user-attachments/assets/b658fd9c-381c-4356-9183-dcd18eaaeac4" />
+<img width="641" height="434" alt="Screenshot 2026-11-30 143727" src="https://github.com/user-attachments/assets/0567e1ee-ebc7-47b4-a1df-0fe05183d6ab" />
+<img width="544" height="449" alt="Screenshot 2026-11-30 143743" src="https://github.com/user-attachments/assets/8396f1ad-8cc6-4d32-98da-3060dd137772" />
+
+
 
