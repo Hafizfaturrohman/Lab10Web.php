@@ -74,4 +74,4 @@ URL lain (mis. `/lab10_php_oop/admin/rahasia`) menghasilkan halaman 404.
 (isi dengan kendala yang Anda alami saat praktikum, mis. `.htaccess` tidak terbaca → aktifkan mod_rewrite dan `AllowOverride All`)
 
 Screenshot tampilan dan latihan
-`<img width="1363" height="613" alt="image" src="https://github.com/user-attachments/assets/fef99e10-05ad-4c6c-b48d-ce74598c1dfd" />`
+
