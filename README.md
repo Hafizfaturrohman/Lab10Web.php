@@ -77,6 +77,7 @@ URL lain (mis. `/lab10_php_oop/admin/rahasia`) menghasilkan halaman 404.
 ## Gambar Tampilan Artikel
 <img width="1361" height="607" alt="Screenshot 2026-11-30 144820" src="https://github.com/user-attachments/assets/55f40542-b9b9-43d8-b1b0-b3079a79bade" />
 <img width="1363" height="613" alt="Screenshot 2026-11-30 150646" src="https://github.com/user-attachments/assets/2218484b-7627-48e5-ac66-604eb8dbffb2" />
+
 ## Gambar Tampilan Kategori
 <img width="852" height="358" alt="Screenshot 2026-11-30 145404" src="https://github.com/user-attachments/assets/d3b12c5c-6c28-48fa-9964-1adafea92c4a" />
 <img width="1365" height="605" alt="Screenshot 2026-11-30 145439" src="https://github.com/user-attachments/assets/8170432d-2ca2-4e48-9d58-c650511bfe44" />
